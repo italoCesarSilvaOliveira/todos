@@ -18,4 +18,9 @@ Including another URLconf
 from django.contrib import admin
 from django.urls import path
 
-urlpatterns = [path("admin/", admin.site.urls)]
+from todos.views import todo_list
+
+urlpatterns = [
+    path("admin/", admin.site.urls),
+    path("", todo_list),
+]
