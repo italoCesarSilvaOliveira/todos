@@ -6,5 +6,8 @@
    },
    "emmet.includeLanguages": {
     "django-html": "html"
-   }
+  },
+  "[django-html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  }
 } 
